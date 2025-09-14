@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activit • Support Center</title>
+
+  <style>
+    :root {
+      --primary: #F87E0F;
+      --dark: #7c7c7c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff;
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 680px;
+      margin: 48px auto;
+      padding: 24px 32px 40px;
+      border: 1px solid #f2f2f2;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+      text-align: center;
+    }
+    .logo { width: 210px; margin-bottom: -32px; }
+    h1 { font-size: 28px; margin: 40px 0 12px; color: var(--primary); }
+    h2 { font-size: 22px; margin: 32px 0 12px; color: var(--primary); }
+    p, li { font-size: 16px; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 16px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .btn:hover { transform: scale(1.02); }
+    .section { margin-top: 32px; text-align: left; }
+    details { margin-bottom: 12px; }
+    .footer { margin-top: 48px; font-size: 13px; color: #aaa; }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <img src="transaparente.png" alt="Activit logo" class="logo" />
+
+    <h1 id="title">Welcome to the Activit Support Center</h1>
+    <p id="intro">This is our official support page where users can request help, ask questions, or get in touch with us.</p>
+
+    <!-- Contact -->
+    <div class="section" id="contact">
+      <h2 id="contact-title">📬 Contact Us</h2>
+      <p id="contact-text">
+        Need help? Write us at <strong>info@activit.me</strong> or tap the button below.
+        We respond to all support inquiries within 24 business hours.
+      </p>
+      <a class="btn" href="mailto:info@activit.me?subject=Activit%20App%20Support" id="btn-contact">
+        Email Support
+      </a>
+    </div>
+
+    <!-- FAQ -->
+    <div class="section" id="faq">
+      <h2 id="faq-title">❓ Frequently Asked Questions</h2>
+
+      <details>
+        <summary id="q1">How do I join an activity?</summary>
+        <p id="a1">Tap on any activity and hit “Like / Join”. Once approved, you’ll join the group chat automatically.</p>
+      </details>
+
+      <details>
+        <summary id="q2">How can I report inappropriate content?</summary>
+        <p id="a2">Open the activity or user profile and press “Report”. Our moderation team will review it within 24 hours.</p>
+      </details>
+
+      <details>
+        <summary id="q3">What if I have issues with the app?</summary>
+        <p id="a3">Please contact us at info@activit.me — we’re happy to help with any technical or account-related questions.</p>
+      </details>
+
+      <details>
+        <summary id="q4">How does carpooling work?</summary>
+        <p id="a4">If someone offers a ride in a chat, they can accept passengers manually. Once accepted, seats get filled automatically with icons. You can cancel your spot anytime.</p>
+      </details>
+
+      <details>
+        <summary id="q5">What is the Shopping List?</summary>
+        <p id="a5">Each event has a collaborative shopping list. Participants can add items and mark what they’ll bring. It's great for meals, beach days or barbecues!</p>
+      </details>
+
+      <details>
+        <summary id="q6">Can I use Activit without registering?</summary>
+        <p id="a6">Yes, you can explore as a guest by choosing a city, but to join or interact in events, you’ll need to register.</p>
+      </details>
+    </div>
+
+    <!-- Legal -->
+    <div class="section" id="resources">
+      <h2 id="legal-title">📄 Legal Documents</h2>
+      <ul>
+        <li>
+          <a href="https://activit.me/privacy.html" target="_blank" rel="noopener" id="link-privacy">
+            View Legal Terms and Privacy Policy
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <p class="footer">
+      &copy; 2025 Activit. All rights reserved. This website, the Activit app, and all related content, features, and design are the property of Activit and may not be copied, reproduced, or distributed without prior written permission.
+    </p>
+  </div>
+
+  <!-- Traducción automática -->
+  <script>
+    const lang = (navigator.language || navigator.userLanguage).toLowerCase();
+    if (lang.startsWith('es')) {
+      document.getElementById("title").innerText = "Centro de Soporte de Activit";
+      document.getElementById("intro").innerText = "Esta es nuestra página oficial de soporte donde puedes pedir ayuda, resolver dudas o contactarnos.";
+      document.getElementById("contact-title").innerText = "📬 Contáctanos";
+      document.getElementById("contact-text").innerHTML = "¿Necesitas ayuda? Escríbenos a <strong>info@activit.me</strong> o pulsa el botón. Respondemos en menos de 24 horas hábiles.";
+      document.getElementById("btn-contact").innerText = "Enviar correo";
+
+      document.getElementById("faq-title").innerText = "❓ Preguntas Frecuentes";
+      document.getElementById("q1").innerText = "¿Cómo me uno a una actividad?";
+      document.getElementById("a1").innerText = "Toca cualquier actividad y pulsa 'Like / Join'. Si te aprueban, entrarás automáticamente en el chat del grupo.";
+
+      document.getElementById("q2").innerText = "¿Cómo reporto contenido inapropiado?";
+      document.getElementById("a2").innerText = "Abre la actividad o perfil del usuario y pulsa 'Report'. Nuestro equipo lo revisará en menos de 24 horas.";
+
+      document.getElementById("q3").innerText = "¿Qué hago si tengo problemas con la app?";
+      document.getElementById("a3").innerText = "Escríbenos a info@activit.me. Te ayudamos encantados con problemas técnicos o de cuenta.";
+
+      document.getElementById("q4").innerText = "¿Cómo funciona el carpool?";
+      document.getElementById("a4").innerText = "Si alguien ofrece coche en un chat, puede aceptar pasajeros. Al ser aceptado, ocupas una plaza. Puedes cancelar cuando quieras.";
+
+      document.getElementById("q5").innerText = "¿Qué es la Lista de la Compra?";
+      document.getElementById("a5").innerText = "Cada evento tiene una lista colaborativa. Los participantes pueden añadir ítems y marcar los que llevarán. Ideal para comidas, playas o barbacoas.";
+
+      document.getElementById("q6").innerText = "¿Puedo usar Activit sin registrarme?";
+      document.getElementById("a6").innerText = "Sí. Puedes explorar como invitado eligiendo ciudad, pero para unirte o interactuar necesitas registrarte.";
+
+      document.getElementById("legal-title").innerText = "📄 Documentos Legales";
+      document.getElementById("link-privacy").innerText = "Ver Términos Legales y Política de Privacidad";
+    }
+  </script>
+</body>
+</html>

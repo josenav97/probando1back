@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activit - Descarga</title>
+  <script>
+    const ua = navigator.userAgent.toLowerCase();
+    if (/android/.test(ua)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.josenav97.activit&pcampaignid=web_share";
+    } else if (/iphone|ipad|ipod/.test(ua)) {
+      window.location.href = "https://apps.apple.com/au/app/activit/id6745059907";
+    } else {
+      window.location.href = "https://activit.me/About-us.html";
+    }
+  </script>
+</head>
+<body>
+  <p>Redirigiendo a la app...</p>
+</body>
+</html>

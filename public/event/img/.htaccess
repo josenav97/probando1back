@@ -1,0 +1,6 @@
+<FilesMatch "\.(php|phtml|php5|phps)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+Options -Indexes

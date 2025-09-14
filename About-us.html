@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Activit</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #ffffff, #fef4e9);
+      color: #333;
+      padding: 10px;
+      line-height: 1.4;
+      text-align: center;
+      margin: 0;
+    }
+    .logo {
+      width: 220px;
+      height: auto;
+      margin-top: 10px;
+      margin-bottom: -60px;
+      transition: transform 0.3s ease-in-out;
+    }
+    .logo:hover {
+      transform: scale(1.05);
+    }
+    h1, h2 {
+      color: #F87E0F;
+    }
+    h1 { font-size: 32px; margin-top: 4px; margin-bottom: 6px; letter-spacing: 1px; }
+    p {
+      margin: 10px auto 16px auto;
+      font-size: 17px;
+      color: #555;
+      max-width: 700px;
+    }
+    .top-links-container {
+      margin: 20px auto;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      max-width: 900px;
+    }
+    .link-button {
+      background-color: #F87E0F;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 15px;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+      transition: background-color 0.3s, transform 0.2s;
+      min-width: 200px;
+    }
+    .link-button:hover {
+      background-color: #e66e00;
+      transform: translateY(-2px);
+    }
+    .section {
+      margin-top: 40px;
+    }
+    .contact {
+      margin: 20px auto 30px auto;
+      padding: 5px 10px 35px 15px;
+      background-color: #fff3e0;
+      border-radius: 10px;
+      max-width: 600px;
+    }
+    .contact .link-button {
+      background-color: #F87E0F;
+      color: #000;
+      font-weight: normal;
+      font-size: 15px;
+      margin-top: 12px;
+    }
+    .contact a {
+      color: #E53935;
+      text-decoration: underline;
+    }
+    .store-button {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      justify-content: center;
+    }
+    .store-button img {
+      height: 20px;
+      width: auto;
+    }
+    footer {
+      margin-top: 40px;
+      color: #aaa;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <img class="logo" src="https://activit.me/transaparente.png" alt="Activit Logo">
+
+  <div class="top-links-container">
+    <a href="termsandconditions.html" class="link-button" id="link-terms">Terms and Conditions</a>
+    <a href="privacypolicy.html" class="link-button" id="link-privacy">Privacy Policy</a>
+    <a href="eula.html" class="link-button" id="link-eula">EULA</a>
+    <a href="info.html" class="link-button" id="link-more">More Information</a>
+  </div>
+
+  <h1 id="about-title">About Activit</h1>
+  <p id="about-description">
+    Activit is your go-to app for discovering, creating, and joining local events effortlessly.<br>
+    We connect people through meaningful and exciting activities around you.
+  </p>
+
+  <div class="section">
+    <h2 id="mission-title">Our Mission</h2>
+    <p id="mission-text">To empower people to find and join local events with ease, fostering real-life connections and reducing social isolation through meaningful shared experiences.</p>
+  </div>
+
+  <div class="section">
+    <h2 id="vision-title">Our Vision</h2>
+    <p id="vision-text">To become the most trusted and widely used platform for local social engagement, enabling people in every city to feel connected, welcome, and active.</p>
+  </div>
+
+  <div class="section">
+    <h2 id="values-title">Our Values</h2>
+    <p id="values-text"><strong>Community:</strong> We believe in the power of local gatherings to build strong relationships.<br>
+      <strong>Accessibility:</strong> Everyone deserves a chance to participate and connect.<br>
+      <strong>Simplicity:</strong> Easy to use, quick to discover, effortless to join.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2 id="creator-title">The Creator</h2>
+    <p id="creator-text">Activit was created by José Navarro Astiasarán, a Spanish developer and psychologist who, upon arriving in a new city, found it hard to meet people or discover plans. He wished there was an app like Activit — so he built it. His goal is to help others avoid that same feeling of isolation and to make every new city feel like home.</p>
+  </div>
+
+  <div class="section">
+    <h2 id="getapp-title">Get the App</h2>
+    <p id="getapp-text">Download Activit on your device:</p>
+    <div class="top-links-container" style="gap: 20px;">
+      <a class="link-button store-button" href="https://apps.apple.com/au/app/activit/id6745059907" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="App Store">
+        <span id="btn-appstore">App Store</span>
+      </a>
+      <a class="link-button store-button" href="https://play.google.com/store/apps/details?id=com.josenav97.activit" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" alt="Google Play">
+        <span id="btn-googleplay">Google Play</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="contact">
+    <h2 id="contact-title">Contact Us</h2>
+    <p id="contact-text">Need help? Write us at <a href="mailto:info@activit.me">info@activit.me</a> or tap the button below.<br>We respond to all support inquiries within 24 business hours.</p>
+    <a class="link-button" href="mailto:info@activit.me" id="btn-contact">Email Support</a>
+  </div>
+
+  <footer>
+    &copy; 2025 Activit. All rights reserved.
+  </footer>
+
+  <script>
+    const lang = (navigator.language || navigator.userLanguage).toLowerCase();
+    const isSpanish = lang.startsWith('es');
+
+    if (isSpanish) {
+      document.getElementById("about-title").innerText = "Sobre Activit";
+      document.getElementById("about-description").innerHTML = "Activit es tu app ideal para descubrir, crear y unirte a planes locales fácilmente.<br>Conectamos a las personas a través de actividades significativas y emocionantes cerca de ti.";
+
+      document.getElementById("mission-title").innerText = "Nuestra Misión";
+      document.getElementById("mission-text").innerText = "Empoderar a las personas para que encuentren y se unan a eventos locales fácilmente, fomentando conexiones reales y reduciendo el aislamiento social.";
+
+      document.getElementById("vision-title").innerText = "Nuestra Visión";
+      document.getElementById("vision-text").innerText = "Ser la plataforma más confiable y usada para el compromiso social local, ayudando a todos a sentirse conectados, bienvenidos y activos.";
+
+      document.getElementById("values-title").innerText = "Nuestros Valores";
+      document.getElementById("values-text").innerHTML = "<strong>Comunidad:</strong> Creemos en el poder de reunirse localmente.<br><strong>Accesibilidad:</strong> Todos merecen participar y conectar.<br><strong>Simplicidad:</strong> Fácil de usar, rápido de descubrir, sin esfuerzo para unirse.";
+
+      document.getElementById("creator-title").innerText = "El Creador";
+      document.getElementById("creator-text").innerText = "Activit fue creado por José Navarro Astiasarán, un psicólogo y desarrollador español que, al llegar a una nueva ciudad, encontró difícil hacer amigos o descubrir planes. Deseó que existiera una app como Activit... así que la creó.";
+
+      document.getElementById("getapp-title").innerText = "Descarga la App";
+      document.getElementById("getapp-text").innerText = "Descarga Activit en tu dispositivo:";
+      document.getElementById("btn-appstore").innerText = "App Store";
+      document.getElementById("btn-googleplay").innerText = "Google Play";
+
+      document.getElementById("contact-title").innerText = "Contáctanos";
+      document.getElementById("contact-text").innerHTML = '¿Necesitas ayuda? Escríbenos a <a href="mailto:info@activit.me">info@activit.me</a> o pulsa el botón. Respondemos en menos de 24h.';
+      document.getElementById("btn-contact").innerText = "Enviar correo";
+
+      document.getElementById("link-terms").innerText = "Términos y Condiciones";
+      document.getElementById("link-privacy").innerText = "Política de Privacidad";
+      document.getElementById("link-eula").innerText = "Contrato EULA";
+      document.getElementById("link-more").innerText = "Más información";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+//User registration response user 1 http://127.0.0.1:8000/api/register
+{
+    "status": "success",
+    "message": "User registered successfully.",
+    "data": {
+        "fname": "Developer",
+        "lname": "Testing",
+        "email": "techizeraghubeer@gmail.com",
+        "phone": null,
+        "profile_pic": null,
+        "location_id": null,
+        "interests_text": null,
+        "about": null,
+        "updated_at": "2024-05-07T13:37:21.000000Z",
+        "created_at": "2024-05-07T13:37:12.000000Z",
+        "id": 1,
+        "otp_sent_at": "2024-05-07T13:37:21.984775Z"
+    },
+    "access_token": "1|6RI2u4uaMhF3oDpWe5FpHNbWKP18LZFQzEYlwkrm813b2f71"
+}
+//user 2 response
+{
+    "status": "success",
+    "message": "User registered successfully.",
+    "data": {
+        "fname": "User 1",
+        "lname": "Testing",
+        "email": "testuser1@gmail.com",
+        "phone": null,
+        "profile_pic": null,
+        "location_id": null,
+        "interests_text": null,
+        "about": null,
+        "updated_at": "2024-05-07T13:41:57.000000Z",
+        "created_at": "2024-05-07T13:41:52.000000Z",
+        "id": 2,
+        "otp_sent_at": "2024-05-07T13:41:57.561353Z"
+    },
+    "access_token": "2|HPXeBADrXOmrCLj40UtZ5qnQaqImIDwcwKw9NCIHce9e7d7f"
+}
+
+//create event response http://127.0.0.1:8000/api/events(post)
+{
+    "status": "success",
+    "message": "Event created successfully",
+    "data": {
+        "id": 4,
+        "user_id": 1,
+        "title": "Testing",
+        "event_start_date_time": "07/05/2024T19:17",
+        "event_end_date_time": "07/05/2024T19:17",
+        "location_id": 1,
+        "description": null,
+        "current_loc": "{\"latitude\":\"abc\",\"longitude\":\"xyz\"}",
+        "sent_at": "2024-05-07 13:53:52",
+        "status": "1",
+        "created_at": "2024-05-07T13:53:52.000000Z",
+        "updated_at": "2024-05-07T13:53:52.000000Z",
+        "imgs": [
+            {
+                "id": 4,
+                "event_id": 4,
+                "user_id": 1,
+                "image_path": "event/4/imgs/663a3270a0999_nocover.webp",
+                "created_at": "2024-05-07T13:53:52.000000Z",
+                "updated_at": "2024-05-07T13:53:52.000000Z"
+            }
+        ]
+    }
+}
+//get event response http://127.0.0.1:8000/api/events(get)
+{
+    "status": "success",
+    "data": {
+        "user": {
+            "id": 1,
+            "fname": "Developer",
+            "lname": "Testing",
+            "email": "techizeraghubeer@gmail.com",
+            "email_verified_at": null,
+            "phone": null,
+            "profile_pic": null,
+            "location_id": null,
+            "interests_text": null,
+            "about": null,
+            "status": "1",
+            "otp_sent_at": "2024-05-07 13:37:21",
+            "last_seen": null,
+            "created_at": "2024-05-07T13:37:12.000000Z",
+            "updated_at": "2024-05-07T13:37:21.000000Z"
+        },
+        "events": [
+            {
+                "id": 1,
+                "user_id": 1,
+                "title": "Testing",
+                "event_start_date_time": "07/05/2024T19:17",
+                "event_end_date_time": "07/05/2024T19:17",
+                "location_id": 1,
+                "description": null,
+                "current_loc": "{\"latitude\":\"abc\",\"longitude\":\"xyz\"}",
+                "sent_at": "2024-05-07 13:48:24",
+                "status": "1",
+                "created_at": "2024-05-07T13:48:24.000000Z",
+                "updated_at": "2024-05-07T13:48:24.000000Z",
+                "imgs": []
+            },
+            {
+                "id": 2,
+                "user_id": 1,
+                "title": "Testing",
+                "event_start_date_time": "07/05/2024T19:17",
+                "event_end_date_time": "07/05/2024T19:17",
+                "location_id": 1,
+                "description": null,
+                "current_loc": "{\"latitude\":\"abc\",\"longitude\":\"xyz\"}",
+                "sent_at": "2024-05-07 13:50:09",
+                "status": "1",
+                "created_at": "2024-05-07T13:50:09.000000Z",
+                "updated_at": "2024-05-07T13:50:09.000000Z",
+                "imgs": []
+            },
+            {
+                "id": 3,
+                "user_id": 1,
+                "title": "Testing",
+                "event_start_date_time": "07/05/2024T19:17",
+                "event_end_date_time": "07/05/2024T19:17",
+                "location_id": 1,
+                "description": null,
+                "current_loc": "{\"latitude\":\"abc\",\"longitude\":\"xyz\"}",
+                "sent_at": "2024-05-07 13:51:04",
+                "status": "1",
+                "created_at": "2024-05-07T13:51:04.000000Z",
+                "updated_at": "2024-05-07T13:51:04.000000Z",
+                "imgs": [
+                    {
+                        "id": 1,
+                        "event_id": 3,
+                        "user_id": 1,
+                        "image_path": "event/3/imgs/663a31c885273_1st plan.webp",
+                        "created_at": "2024-05-07T13:51:04.000000Z",
+                        "updated_at": "2024-05-07T13:51:04.000000Z"
+                    },
+                    {
+                        "id": 2,
+                        "event_id": 3,
+                        "user_id": 1,
+                        "image_path": "event/3/imgs/663a31c895349_2nd plan.webp",
+                        "created_at": "2024-05-07T13:51:04.000000Z",
+                        "updated_at": "2024-05-07T13:51:04.000000Z"
+                    },
+                    {
+                        "id": 3,
+                        "event_id": 3,
+                        "user_id": 1,
+                        "image_path": "event/3/imgs/663a31c8a5950_3rd plan.webp",
+                        "created_at": "2024-05-07T13:51:04.000000Z",
+                        "updated_at": "2024-05-07T13:51:04.000000Z"
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "user_id": 1,
+                "title": "Testing",
+                "event_start_date_time": "07/05/2024T19:17",
+                "event_end_date_time": "07/05/2024T19:17",
+                "location_id": 1,
+                "description": null,
+                "current_loc": "{\"latitude\":\"abc\",\"longitude\":\"xyz\"}",
+                "sent_at": "2024-05-07 13:53:52",
+                "status": "1",
+                "created_at": "2024-05-07T13:53:52.000000Z",
+                "updated_at": "2024-05-07T13:53:52.000000Z",
+                "imgs": [
+                    {
+                        "id": 4,
+                        "event_id": 4,
+                        "user_id": 1,
+                        "image_path": "event/4/imgs/663a3270a0999_nocover.webp",
+                        "created_at": "2024-05-07T13:53:52.000000Z",
+                        "updated_at": "2024-05-07T13:53:52.000000Z"
+                    }
+                ]
+            }
+        ]
+    }
+}
+//action api response like/ dislike response
+{
+    "status": "success",
+    "message": "Action updated.",
+    "data": {
+        "user_id": 2,
+        "event_id": "3",
+        "is_like": "1",
+        "sent_at": "2024-05-07T14:27:52.124659Z",
+        "updated_at": "2024-05-07T14:27:52.000000Z",
+        "created_at": "2024-05-07T14:27:52.000000Z",
+        "id": 1
+    }
+}
+//send message resposne http://127.0.0.1:8000/api/send-message(post)
+{
+    "status": "success",
+    "data": {
+        "message": "Testing",
+        "file_path": [
+            "/shared/file/1715092435_image.png",
+            "/shared/file/1715092435_nocover.webp"
+        ],
+        "sent_at": "2024-05-07T14:33:55.529782Z"
+    },
+    "message": "message sent successfuly."
+}

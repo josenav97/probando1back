@@ -1,0 +1,46 @@
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    # Permitir acceso directo a las imágenes en /public/active_gallary
+    RewriteCond %{REQUEST_URI} ^/public/active_gallary/
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
+
+    # Bloquear acceso a archivos sensibles
+    <FilesMatch "^(\.env|\.git|\.gitignore|\.gitattributes|composer\.json|composer\.lock|package\.json|package-lock\.json|artisan|webpack\.mix\.js|vite\.config\.js|.*\.zip|.*\.log|.*\.xml|.*\.md)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+
+    # Proteger carpetas tipo .git
+    RedirectMatch 403 /\.git
+
+    # Bloquear acceso directo a artisan
+    <Files artisan>
+        Order allow,deny
+        Deny from all
+    </Files>
+
+    # Proteger archivos comprimidos como backups
+    RedirectMatch 403 ^/(.*)\.zip$
+    RedirectMatch 403 ^/(.*)\.tar$
+
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Redirigir slashes
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [L,R=301]
+
+    # Redirigir todo a index.php (Laravel)
+   # Redirigir todo al index.php de public/
+    RewriteRule ^$ public/index.php [L]
+    RewriteRule (.*) public/$1 [L]
+
+</IfModule>

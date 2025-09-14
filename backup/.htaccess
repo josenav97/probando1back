@@ -1,0 +1,5 @@
+<FilesMatch "\.(zip|sql|tar|gz)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+Options -Indexes

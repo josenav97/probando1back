@@ -1,0 +1,44 @@
+<IfModule mod_rewrite.c>
+  <IfModule mod_negotiation.c>
+    Options -MultiViews -Indexes
+  </IfModule>
+  # ✅ Permitir acceso directo a imágenes en /public/active_gallary
+  RewriteCond %{REQUEST_URI} ^/public/active_gallary/
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  RewriteEngine On
+
+  # 🔒 Bloquear archivos sensibles (env, logs, backups, claves)
+  <FilesMatch "^(\.env|\.git|\.gitignore|\.gitattributes|composer\.json|composer\.lock|package\.json|package-lock\.json|artisan|webpack\.mix\.js|vite\.config\.js|.*\.zip|.*\.log|.*\.key|.*\.sql|.*\.sh|.*\.xml)$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+
+  # 🔒 Proteger carpetas internas de Laravel y desarrollo
+  RedirectMatch 403 ^/(app|bootstrap|config|database|resources|routes|storage|tests|vendor|node_modules|backup|clone|check)/
+
+  # 🔒 Proteger acceso a carpetas ocultas .git, .idea, etc.
+  RedirectMatch 403 /\.git
+  RedirectMatch 403 /\.idea
+
+  # 🔒 Bloquear acceso directo a artisan
+  <Files artisan>
+    Order allow,deny
+    Deny from all
+  </Files>
+
+  # ✅ Mantener cabecera Authorization (Bearer tokens)
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+  # ✅ Eliminar slash final innecesario
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} (.+)/$
+  RewriteRule ^ %1 [L,R=301]
+
+  # ✅ Redirigir a index.php de Laravel
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^ index.php [L]
+</IfModule>
